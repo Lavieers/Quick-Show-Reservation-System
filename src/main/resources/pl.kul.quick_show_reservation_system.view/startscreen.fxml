@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="500" prefWidth="400" spacing="15" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pl.kul.quick_show_reservation_system.controller.StartScreenController">
+    <Button fx:id="loginButton" minWidth="200" onAction="#handleLogin" styleClass="button" text="Zaloguj" />
+    <Button fx:id="registerButton" minWidth="200" onAction="#handleRegister" styleClass="button" text="Zarejestruj" />
+</VBox>

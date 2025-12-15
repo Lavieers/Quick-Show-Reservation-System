@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="10.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pl.kul.quick_show_reservation_system.controller.DashboardController">
+
+    <Button fx:id="repertuarButton" onAction="#handleShowRepertuar" prefHeight="37.0" prefWidth="224.0" text="Repertuar" />
+    <Button fx:id="reserveSpotButton" onAction="#handleReserveSpot" prefHeight="37.0" prefWidth="224.0" text="Rezerwacja i sprzedaż biletu" />
+    <Button fx:id="checkReservationButton" onAction="#checkReservationStatus" prefHeight="37.0" prefWidth="224.0" text="Sprawdź status rezerwacji" />
+    <Button fx:id="tutajButton" onAction="#Info" prefHeight="37.0" prefWidth="224.0" text="Informacje o teatrze" />
+    <Button fx:id="logoutButton" onAction="#handleLogout" prefHeight="37.0" prefWidth="224.0" text="Wyloguj" />
+</VBox>

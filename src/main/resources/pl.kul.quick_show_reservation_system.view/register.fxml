@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="500" prefWidth="400" spacing="10" stylesheets="@style.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="pl.kul.quick_show_reservation_system.controller.RegisterController">
+    <TextField fx:id="usernameField" maxWidth="200" promptText="Nazwa Użytkownika" />
+    <PasswordField fx:id="passwordField" maxWidth="200" promptText="Hasło" />
+    <TextField fx:id="firstNameField" maxWidth="200" promptText="Imię" />
+    <TextField fx:id="lastNameField" maxWidth="200" promptText="Nazwisko" />
+    <Button fx:id="registerButton" maxWidth="120.0" prefHeight="37.0" prefWidth="120.0" text="Zarejestruj" />
+    <Button fx:id="backButton" onAction="#handleBackAction" prefHeight="37.0" prefWidth="120.0" styleClass="back-button" text="Powrót" />
+
+</VBox>

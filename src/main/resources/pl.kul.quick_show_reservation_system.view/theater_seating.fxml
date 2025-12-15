@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx/8.0.171"
+            fx:controller="pl.kul.quick_show_reservation_system.controller.SeatingController">
+    <top>
+        <Button fx:id="backButton" onAction="#myAccount" stylesheets="@style.css" prefHeight="37.0" prefWidth="120.0" styleClass="back-button" text="Powrót" />
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="SCENA"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+
+            <GridPane fx:id="mainHall" alignment="CENTER" hgap="5" vgap="5">
+                <!-- Kolumna z etykietami rzędów -->
+                <Label text="     A" GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     B" GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     C" GridPane.rowIndex="2" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     D" GridPane.rowIndex="3" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     E" GridPane.rowIndex="4" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     F" GridPane.rowIndex="5" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="     G" GridPane.rowIndex="6" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+                <Button text="1" GridPane.rowIndex="0" GridPane.columnIndex="1" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="2" GridPane.rowIndex="0" GridPane.columnIndex="2" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="3" GridPane.rowIndex="0" GridPane.columnIndex="3" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="4" GridPane.rowIndex="0" GridPane.columnIndex="4" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="5" GridPane.rowIndex="0" GridPane.columnIndex="5" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="6" GridPane.rowIndex="0" GridPane.columnIndex="6" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="7" GridPane.rowIndex="0" GridPane.columnIndex="7" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="8" GridPane.rowIndex="0" GridPane.columnIndex="8" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="9" GridPane.rowIndex="0" GridPane.columnIndex="9" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="10" GridPane.rowIndex="0" GridPane.columnIndex="10" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="11" GridPane.rowIndex="0" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="12" GridPane.rowIndex="0" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="13" GridPane.rowIndex="0" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="14" GridPane.rowIndex="0" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="15" GridPane.rowIndex="0" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="16" GridPane.rowIndex="0" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="17" GridPane.rowIndex="0" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="18" GridPane.rowIndex="0" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="19" GridPane.rowIndex="0" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="20" GridPane.rowIndex="0" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="21" GridPane.rowIndex="0" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="22" GridPane.rowIndex="0" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="23" GridPane.rowIndex="0" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="24" GridPane.rowIndex="0" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="25" GridPane.rowIndex="0" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;" />
+
+                <!-- Rząd B -->
+                <Button text="1" GridPane.rowIndex="1" GridPane.columnIndex="1" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="2" GridPane.rowIndex="1" GridPane.columnIndex="2" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="3" GridPane.rowIndex="1" GridPane.columnIndex="3" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="4" GridPane.rowIndex="1" GridPane.columnIndex="4" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="5" GridPane.rowIndex="1" GridPane.columnIndex="5" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="6" GridPane.rowIndex="1" GridPane.columnIndex="6" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="7" GridPane.rowIndex="1" GridPane.columnIndex="7" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="8" GridPane.rowIndex="1" GridPane.columnIndex="8" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="9" GridPane.rowIndex="1" GridPane.columnIndex="9" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="10" GridPane.rowIndex="1" GridPane.columnIndex="10" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="11" GridPane.rowIndex="1" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="12" GridPane.rowIndex="1" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="13" GridPane.rowIndex="1" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="14" GridPane.rowIndex="1" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="15" GridPane.rowIndex="1" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="16" GridPane.rowIndex="1" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="17" GridPane.rowIndex="1" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="18" GridPane.rowIndex="1" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="19" GridPane.rowIndex="1" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="20" GridPane.rowIndex="1" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="21" GridPane.rowIndex="1" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="22" GridPane.rowIndex="1" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="23" GridPane.rowIndex="1" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="24" GridPane.rowIndex="1" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="25" GridPane.rowIndex="1" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;" />
+
+                <!-- Rząd B -->
+                <Button text="1" GridPane.rowIndex="2" GridPane.columnIndex="1" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="2" GridPane.rowIndex="2" GridPane.columnIndex="2" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="3" GridPane.rowIndex="2" GridPane.columnIndex="3" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="4" GridPane.rowIndex="2" GridPane.columnIndex="4" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="5" GridPane.rowIndex="2" GridPane.columnIndex="5" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="6" GridPane.rowIndex="2" GridPane.columnIndex="6" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="7" GridPane.rowIndex="2" GridPane.columnIndex="7" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="8" GridPane.rowIndex="2" GridPane.columnIndex="8" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="9" GridPane.rowIndex="2" GridPane.columnIndex="9" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="10" GridPane.rowIndex="2" GridPane.columnIndex="10" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="11" GridPane.rowIndex="2" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="12" GridPane.rowIndex="2" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="13" GridPane.rowIndex="2" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="14" GridPane.rowIndex="2" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="15" GridPane.rowIndex="2" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="16" GridPane.rowIndex="2" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="17" GridPane.rowIndex="2" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="18" GridPane.rowIndex="2" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="19" GridPane.rowIndex="2" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="20" GridPane.rowIndex="2" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="21" GridPane.rowIndex="2" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="22" GridPane.rowIndex="2" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="23" GridPane.rowIndex="2" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="24" GridPane.rowIndex="2" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="25" GridPane.rowIndex="2" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;" />
+
+                <!-- Rząd D -->
+                <Button text="1" GridPane.rowIndex="3" GridPane.columnIndex="1" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="2" GridPane.rowIndex="3" GridPane.columnIndex="2" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="3" GridPane.rowIndex="3" GridPane.columnIndex="3" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="4" GridPane.rowIndex="3" GridPane.columnIndex="4" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="5" GridPane.rowIndex="3" GridPane.columnIndex="5" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="6" GridPane.rowIndex="3" GridPane.columnIndex="6" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="7" GridPane.rowIndex="3" GridPane.columnIndex="7" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="8" GridPane.rowIndex="3" GridPane.columnIndex="8" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="9" GridPane.rowIndex="3" GridPane.columnIndex="9" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="10" GridPane.rowIndex="3" GridPane.columnIndex="10" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="11" GridPane.rowIndex="3" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="12" GridPane.rowIndex="3" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="13" GridPane.rowIndex="3" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="14" GridPane.rowIndex="3" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="15" GridPane.rowIndex="3" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="16" GridPane.rowIndex="3" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="17" GridPane.rowIndex="3" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="18" GridPane.rowIndex="3" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="19" GridPane.rowIndex="3" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="20" GridPane.rowIndex="3" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="21" GridPane.rowIndex="3" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="22" GridPane.rowIndex="3" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="23" GridPane.rowIndex="3" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="24" GridPane.rowIndex="3" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;" />
+                <Button text="25" GridPane.rowIndex="3" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;" />
+
+                <Button text="1"  GridPane.rowIndex="4" GridPane.columnIndex="1"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="4" GridPane.columnIndex="2"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="4" GridPane.columnIndex="3"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="4" GridPane.columnIndex="4"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="4" GridPane.columnIndex="5"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="4" GridPane.columnIndex="6"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="4" GridPane.columnIndex="7"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="4" GridPane.columnIndex="8"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="4" GridPane.columnIndex="9"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="4" GridPane.columnIndex="10"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="4" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="4" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="4" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="4" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="4" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="16" GridPane.rowIndex="4" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="17" GridPane.rowIndex="4" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="18" GridPane.rowIndex="4" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="19" GridPane.rowIndex="4" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="20" GridPane.rowIndex="4" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="21" GridPane.rowIndex="4" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="22" GridPane.rowIndex="4" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="23" GridPane.rowIndex="4" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="24" GridPane.rowIndex="4" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="25" GridPane.rowIndex="4" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;"/>
+
+                <Button text="1"  GridPane.rowIndex="5" GridPane.columnIndex="1"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="5" GridPane.columnIndex="2"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="5" GridPane.columnIndex="3"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="5" GridPane.columnIndex="4"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="5" GridPane.columnIndex="5"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="5" GridPane.columnIndex="6"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="5" GridPane.columnIndex="7"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="5" GridPane.columnIndex="8"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="5" GridPane.columnIndex="9"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="5" GridPane.columnIndex="10"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="5" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="5" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="5" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="5" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="5" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="16" GridPane.rowIndex="5" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="17" GridPane.rowIndex="5" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="18" GridPane.rowIndex="5" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="19" GridPane.rowIndex="5" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="20" GridPane.rowIndex="5" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="21" GridPane.rowIndex="5" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="22" GridPane.rowIndex="5" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="23" GridPane.rowIndex="5" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="24" GridPane.rowIndex="5" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="25" GridPane.rowIndex="5" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;"/>
+
+                <Button text="1"  GridPane.rowIndex="6" GridPane.columnIndex="1"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="6" GridPane.columnIndex="2"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="6" GridPane.columnIndex="3"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="6" GridPane.columnIndex="4"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="6" GridPane.columnIndex="5"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="6" GridPane.columnIndex="6"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="6" GridPane.columnIndex="7"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="6" GridPane.columnIndex="8"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="6" GridPane.columnIndex="9"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="6" GridPane.columnIndex="10"  style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="6" GridPane.columnIndex="11" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="6" GridPane.columnIndex="12" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="6" GridPane.columnIndex="13" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="6" GridPane.columnIndex="14" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="6" GridPane.columnIndex="15" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="16" GridPane.rowIndex="6" GridPane.columnIndex="16" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="17" GridPane.rowIndex="6" GridPane.columnIndex="17" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="18" GridPane.rowIndex="6" GridPane.columnIndex="18" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="19" GridPane.rowIndex="6" GridPane.columnIndex="19" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="20" GridPane.rowIndex="6" GridPane.columnIndex="20" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="21" GridPane.rowIndex="6" GridPane.columnIndex="21" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="22" GridPane.rowIndex="6" GridPane.columnIndex="22" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="23" GridPane.rowIndex="6" GridPane.columnIndex="23" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="24" GridPane.rowIndex="6" GridPane.columnIndex="24" style="-fx-background-color: green; -fx-text-fill: white;"/>
+                <Button text="25" GridPane.rowIndex="6" GridPane.columnIndex="25" style="-fx-background-color: green; -fx-text-fill: white;"/>
+
+            </GridPane>
+
+
+            <!-- *********************************** -->
+            <!--      2 RZĘDY VIP (25x2)            -->
+            <!-- *********************************** -->
+
+
+            <GridPane fx:id="vip" alignment="CENTER" hgap="5" vgap="5">
+                <Label text="VIP A" GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="VIP B" GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+                <!-- Rząd 1 (rowIndex = 0) -->
+                <Button text="1" GridPane.rowIndex="0" GridPane.columnIndex="1" style="-fx-background-color: #b803ff; -fx-text-fill: white;" />
+                <Button text="2" GridPane.rowIndex="0" GridPane.columnIndex="2" style="-fx-background-color: #b803ff; -fx-text-fill: white;" />
+                <Button text="3" GridPane.rowIndex="0" GridPane.columnIndex="3" style="-fx-background-color: #b803ff; -fx-text-fill: white;" />
+                <Button text="4" GridPane.rowIndex="0" GridPane.columnIndex="4" style="-fx-background-color: #b803ff; -fx-text-fill: white;" />
+                <Button text="5" GridPane.rowIndex="0" GridPane.columnIndex="5" style="-fx-background-color: #b803ff; -fx-text-fill: white;" />
+                <Button text="6"  GridPane.rowIndex="0" GridPane.columnIndex="6"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="0" GridPane.columnIndex="7"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="0" GridPane.columnIndex="8"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="0" GridPane.columnIndex="9"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="0" GridPane.columnIndex="10"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="0" GridPane.columnIndex="11" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="0" GridPane.columnIndex="12" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="0" GridPane.columnIndex="13" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="0" GridPane.columnIndex="14" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="0" GridPane.columnIndex="15" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="16" GridPane.rowIndex="0" GridPane.columnIndex="16" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="17" GridPane.rowIndex="0" GridPane.columnIndex="17" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="18" GridPane.rowIndex="0" GridPane.columnIndex="18" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="19" GridPane.rowIndex="0" GridPane.columnIndex="19" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="20" GridPane.rowIndex="0" GridPane.columnIndex="20" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="21" GridPane.rowIndex="0" GridPane.columnIndex="21" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="22" GridPane.rowIndex="0" GridPane.columnIndex="22" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="23" GridPane.rowIndex="0" GridPane.columnIndex="23" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="24" GridPane.rowIndex="0" GridPane.columnIndex="24" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="25" GridPane.rowIndex="0" GridPane.columnIndex="25" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+
+                <!-- Rząd 2 (rowIndex = 1) -->
+                <Button text="1"  GridPane.rowIndex="1" GridPane.columnIndex="1"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="1" GridPane.columnIndex="2"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="1" GridPane.columnIndex="3"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="1" GridPane.columnIndex="4"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="1" GridPane.columnIndex="5"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="1" GridPane.columnIndex="6"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="1" GridPane.columnIndex="7"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="1" GridPane.columnIndex="8"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="1" GridPane.columnIndex="9"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="1" GridPane.columnIndex="10"  style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="1" GridPane.columnIndex="11" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="1" GridPane.columnIndex="12" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="1" GridPane.columnIndex="13" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="1" GridPane.columnIndex="14" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="1" GridPane.columnIndex="15" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="16" GridPane.rowIndex="1" GridPane.columnIndex="16" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="17" GridPane.rowIndex="1" GridPane.columnIndex="17" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="18" GridPane.rowIndex="1" GridPane.columnIndex="18" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="19" GridPane.rowIndex="1" GridPane.columnIndex="19" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="20" GridPane.rowIndex="1" GridPane.columnIndex="20" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="21" GridPane.rowIndex="1" GridPane.columnIndex="21" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="22" GridPane.rowIndex="1" GridPane.columnIndex="22" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="23" GridPane.rowIndex="1" GridPane.columnIndex="23" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="24" GridPane.rowIndex="1" GridPane.columnIndex="24" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+                <Button text="25" GridPane.rowIndex="1" GridPane.columnIndex="25" style="-fx-background-color: #b803ff; -fx-text-fill: white;"/>
+
+            </GridPane>
+
+
+
+            <!-- *********************************** -->
+            <!--    BALKON: 3 RZĘDY, po 15 miejsc    -->
+            <!-- *********************************** -->
+            <Label text="BALKON"
+                   style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+            <GridPane fx:id="balcony" alignment="CENTER" hgap="5" vgap="5">
+                <Label text="A.B" GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="B.B" GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+                <Label text="C.B" GridPane.rowIndex="2" GridPane.columnIndex="0" style="-fx-font-size: 14px; -fx-font-weight: bold;" />
+
+
+                <!-- Rząd 1 (rowIndex = 0) => 15 kolumn (0..14) -->
+                <Button text="1"  GridPane.rowIndex="0" GridPane.columnIndex="1"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="0" GridPane.columnIndex="2"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="0" GridPane.columnIndex="3"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="0" GridPane.columnIndex="4"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="0" GridPane.columnIndex="5"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="0" GridPane.columnIndex="6"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="0" GridPane.columnIndex="7"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="0" GridPane.columnIndex="8"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="0" GridPane.columnIndex="9"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="0" GridPane.columnIndex="10"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="0" GridPane.columnIndex="11" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="0" GridPane.columnIndex="12" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="0" GridPane.columnIndex="13" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="0" GridPane.columnIndex="14" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="0" GridPane.columnIndex="15" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <!-- Rząd 2 (rowIndex = 1) -->
+                <Button text="1"  GridPane.rowIndex="1" GridPane.columnIndex="1"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="1" GridPane.columnIndex="2"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="1" GridPane.columnIndex="3"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="1" GridPane.columnIndex="4"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="1" GridPane.columnIndex="5"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="1" GridPane.columnIndex="6"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="1" GridPane.columnIndex="7"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="1" GridPane.columnIndex="8"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="1" GridPane.columnIndex="9"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="1" GridPane.columnIndex="10"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="1" GridPane.columnIndex="11" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="1" GridPane.columnIndex="12" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="1" GridPane.columnIndex="13" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="1" GridPane.columnIndex="14" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="1" GridPane.columnIndex="15" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <!-- Rząd 3 (rowIndex = 2) -->
+                <Button text="1"  GridPane.rowIndex="2" GridPane.columnIndex="1"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="2"  GridPane.rowIndex="2" GridPane.columnIndex="2"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="3"  GridPane.rowIndex="2" GridPane.columnIndex="3"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="4"  GridPane.rowIndex="2" GridPane.columnIndex="4"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="5"  GridPane.rowIndex="2" GridPane.columnIndex="5"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="6"  GridPane.rowIndex="2" GridPane.columnIndex="6"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="7"  GridPane.rowIndex="2" GridPane.columnIndex="7"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="8"  GridPane.rowIndex="2" GridPane.columnIndex="8"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="9"  GridPane.rowIndex="2" GridPane.columnIndex="9"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="10" GridPane.rowIndex="2" GridPane.columnIndex="10"  style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="11" GridPane.rowIndex="2" GridPane.columnIndex="11" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="12" GridPane.rowIndex="2" GridPane.columnIndex="12" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="13" GridPane.rowIndex="2" GridPane.columnIndex="13" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="14" GridPane.rowIndex="2" GridPane.columnIndex="14" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+                <Button text="15" GridPane.rowIndex="2" GridPane.columnIndex="15" style="-fx-background-color: blue; -fx-text-fill: white;"/>
+
+            </GridPane>
+
+        </VBox>
+    </center>
+    <!-- Dolna sekcja: LEGENDA MIEJSC (nieco wyżej dzięki paddingowi) -->
+    <bottom>
+        <HBox spacing="20" alignment="CENTER" BorderPane.alignment="CENTER"
+              style="-fx-padding: 0 0 20 0;">
+
+            <!-- Nagłówek legendy -->
+            <Label text="Legenda:" style="-fx-font-weight: bold;"/>
+
+            <!-- Legenda dla miejsc zwykłych (zielone) -->
+            <HBox spacing="5">
+                <!-- Mini-przycisk w kolorze zielonym, wyłączony -->
+                <Button text="" disable="true"
+                        style="-fx-background-color: green; -fx-text-fill: white; -fx-pref-width: 30; -fx-pref-height: 25;" />
+                <Label text="– Miejsce zwykłe"/>
+            </HBox>
+
+            <!-- Legenda dla miejsc VIP (fioletowe) -->
+            <HBox spacing="5">
+                <Button text="" disable="true"
+                        style="-fx-background-color: #b803ff; -fx-text-fill: white; -fx-pref-width: 30; -fx-pref-height: 25;" />
+                <Label text="– Miejsce VIP"/>
+            </HBox>
+
+            <!-- Legenda dla balkonowych (niebieskie) -->
+            <HBox spacing="5">
+                <Button text="" disable="true"
+                        style="-fx-background-color: blue; -fx-text-fill: white; -fx-pref-width: 30; -fx-pref-height: 25;" />
+                <Label text="– Miejsce na balkonie"/>
+            </HBox>
+        </HBox>
+    </bottom>
+</BorderPane>

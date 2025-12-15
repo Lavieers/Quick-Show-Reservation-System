@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="500" prefWidth="400" spacing="10" stylesheets="@style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="pl.kul.quick_show_reservation_system.controller.LoginController">
+    <TextField fx:id="usernameField" maxWidth="200" promptText="Nazwa użytkownika" />
+    <PasswordField fx:id="passwordField" maxWidth="200" promptText="Hasło" />
+    <Button maxWidth="127.0" onAction="#handleLogin" prefHeight="37.0" prefWidth="120.0" text="Zaloguj" />
+    <Button fx:id="backButton" onAction="#handleBackAction" prefHeight="37.0" prefWidth="120.0" styleClass="back-button" text="Powrót" />
+</VBox>

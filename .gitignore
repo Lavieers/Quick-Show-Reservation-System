@@ -1,0 +1,15 @@
+# Folder konfiguracyjny IntelliJ
+.idea/
+
+# Skompilowane pliki (Maven/Gradle)
+target/
+
+# Logi, cache
+*.log
+*.iml
+
+# Pliki środowiskowe
+.env
+
+# Pliki testowe
+# Możesz dodać więcej, jeśli używasz innych narzędzi
